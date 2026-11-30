@@ -22,10 +22,6 @@ disciplina de Business Intelligence a um contexto educacional,
 transformando dados em informações relevantes para apoiar
 a análise do desempenho acadêmico e a tomada de decisão.
 
-O projeto tem como objetivo identificar lacunas de conhecimento
-dos concluintes do curso de Gestão da Informação por eixo
-temático do ENADE 2026.
-
 ## Apresentação do projeto
 
 O vídeo explicativo apresentará a proposta do projeto,
