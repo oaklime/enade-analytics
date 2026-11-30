@@ -10,7 +10,7 @@
 O ENADE Analytics é uma solução de Business Intelligence (BI)
 desenvolvida como Projeto Integrador da disciplina de
 Business Intelligence, do 6º período do curso de Gestão
-da Informação do Instituto Federal do Paraná (IFPR).
+da Tecnologia da Informação do Instituto Federal do Paraná (IFPR).
 
 O projeto tem como objetivo identificar lacunas de conhecimento
 dos concluintes do curso por eixo temático do ENADE 2026,
