@@ -104,7 +104,7 @@ com foco na análise das lacunas de conhecimento por eixo temático.
 | Informação | Descrição |
 |---|---|
 | Instituição | Instituto Federal do Paraná (IFPR) |
-| Curso | Gestão da Informação |
+| Curso | Gestão da Tecnologia da Informação |
 | Disciplina | Business Intelligence |
 | Período | 6º período |
 | Projeto | Projeto Integrador |
