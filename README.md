@@ -26,7 +26,7 @@ a solução desenvolvida e os principais indicadores do dashboard.
 
 | Entregável | Arquivo |
 |---|---|
-| Dashboard em PDF | [Visualizar PDF](dashboard/Enade_Analytics_Dashboard.pdf) |
+| Dashboard em PDF | [Visualizar PDF](dashboard/enade_analytics_dashboard.pdf) |
 | Dashboard Power BI | [Arquivo PBIX](dashboard/enade_analytics_dashboard.pbix) |
 | Script SQL completo | [Script SQL](database/script_enade_completo.sql) |
 | Script de população | [Script SQL](database/02_popular_cursos_instituicoes.sql) |
@@ -63,7 +63,7 @@ flowchart LR
 O dashboard foi desenvolvido utilizando o Microsoft Power BI,
 com foco na análise das lacunas de conhecimento por eixo temático.
 
-- [Visualizar dashboard em PDF](dashboard/Enade_Analytics_Dashboard.pdf)
+- [Visualizar dashboard em PDF](dashboard/enade_analytics_dashboard.pdf)
 - [Acessar arquivo Power BI](dashboard/enade_analytics_dashboard.pbix)
 
 ## Tecnologias utilizadas
