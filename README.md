@@ -7,9 +7,20 @@
 
 ## Sobre o projeto
 
-O ENADE Analytics é uma solução de Business Intelligence
-desenvolvida como Projeto Integrador do Instituto Federal
-do Paraná (IFPR).
+O ENADE Analytics é uma solução de Business Intelligence (BI)
+desenvolvida como Projeto Integrador da disciplina de
+Business Intelligence, do 6º período do curso de Gestão
+da Informação do Instituto Federal do Paraná (IFPR).
+
+O projeto tem como objetivo identificar lacunas de conhecimento
+dos concluintes do curso por eixo temático do ENADE 2026,
+utilizando técnicas de modelagem de dados, Data Warehouse
+e visualização de indicadores.
+
+A proposta busca aplicar os conhecimentos adquiridos na
+disciplina de Business Intelligence a um contexto educacional,
+transformando dados em informações relevantes para apoiar
+a análise do desempenho acadêmico e a tomada de decisão.
 
 O projeto tem como objetivo identificar lacunas de conhecimento
 dos concluintes do curso de Gestão da Informação por eixo
@@ -92,8 +103,13 @@ com foco na análise das lacunas de conhecimento por eixo temático.
 - Alessandro Cordeiro
 - Jackson Borges
 
-## Instituição
+## Identificação acadêmica
 
-Instituto Federal do Paraná (IFPR)
-
-Projeto Integrador — 2026
+| Informação | Descrição |
+|---|---|
+| Instituição | Instituto Federal do Paraná (IFPR) |
+| Curso | Gestão da Informação |
+| Disciplina | Business Intelligence |
+| Período | 6º período |
+| Projeto | Projeto Integrador |
+| Ano | 2026 |
